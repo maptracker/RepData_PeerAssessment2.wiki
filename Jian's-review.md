@@ -1,0 +1,1 @@
+I liked the comprehensive data cleansing and spot checking of seemingly outlier data points.  The output displays, especially the hexagon based US map with color coding, are very nice.  Thanks and I learn a lot by reading your work.
